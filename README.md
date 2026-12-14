@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BotCity is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://botcity.dev
+BotCity provides a platform for automating desktop and web applications using Python and AI. Their solution enables developers and enterprises to build bots that interact with graphical user interfaces, integrate with APIs, and orchestrate workflows without needing low‑level code. BotCity focuses on simplifying RPA (Robotic Process Automation) and AI governance, offering tools for testing, deployment, and monitoring of automation scripts across Windows, macOS, and Linux environments. The company is backed by Y‑Combinator and aims to accelerate digital transformation through accessible automation technology.
+
+**Areas:** Python · AI Governance · Automation · Citizen Developers · Orchestrator · DevTools · Insights
+
+## BotCity on APIs.io
+
+Everything profiled for BotCity is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/botcity/](https://apis.io/providers/botcity/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [BotCity API](https://apis.io/apis/botcity/botcity-api-2/) — BotCity provides a platform for automating desktop and web applications via Python and AI. Documentation is at https://documentation.botcity.dev/.
+- [BotCity API](https://apis.io/apis/botcity/botcity-api/) — BotCity API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-14); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Botcity Webhooks](https://apis.io/asyncapis/botcity/botcity-webhooks/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetApiV1InsightsAutomationResponse](https://apis.io/schemas/botcity/botcity-get-api-v1-insights-automation-response/)
+- [GetApiV1InsightsRunnersResponse](https://apis.io/schemas/botcity/botcity-get-api-v1-insights-runners-response/)
+- [GetApiV1InsightsTasksResponse](https://apis.io/schemas/botcity/botcity-get-api-v1-insights-tasks-response/)
+- [PostApiV2WorkspaceLoginRequest](https://apis.io/schemas/botcity/botcity-post-api-v2-workspace-login-request/)
+- [PostApiV2WorkspaceLoginResponse](https://apis.io/schemas/botcity/botcity-post-api-v2-workspace-login-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Botcity Context](https://apis.io/jsonld/botcity/botcity-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BotCity API Rules](https://apis.io/rules/botcity/botcity-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BotCity Domain Security](https://apis.io/security/botcity/botcity-domain-security/)
+- [BotCity Trust Center](https://apis.io/security/botcity/botcity-trust-center/)
+- [BotCity Vulnerability Disclosure](https://apis.io/security/botcity/botcity-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://botcity.dev)
+- [Documentation](https://developers.botcity.dev/)
+- [Getting started](https://documentation.botcity.dev/getting-started/botcity-studio-sdk/index)
+- [Support](https://support.botcity.dev/portal/en/home)
+- [Blog](https://blog.botcity.dev)
+- [Security](https://botcity.dev/security)
+- [Compliance](https://botcity.dev/security)
+- [Terms of service](https://botcity.dev/terms-and-conditions)
+- [Privacy policy](https://botcity.dev/privacy-policy)
+- [GitHub](https://github.com/botcity-dev)
+
+## API Evangelist rating
+
+**Kin Score 6.1** — minimal · rubric 0.35.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 6.4 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/botcity/](https://apis.io/providers/botcity/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BotCity: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/botcity/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
